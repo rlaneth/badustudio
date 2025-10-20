@@ -12,9 +12,10 @@ featuring 13 customizable LCD keys, plus a stats window for CPU/GPU monitoring.
 
 D200 units have been shipping with an open ADB root shell and numerous other
 characteristics that make the device extremely tinker-friendly.
+
 [Lucas Teske (@racerxdl)](https://github.com/racerxdl)
 [mentioned this on October 11, 2025](https://x.com/lucasteske/status/1977145424881561907),
-which led to this project. This exploits that access to turn the device into a
+which led to this project, which exploits that access to turn the device into a
 dedicated Bad Apple!! player.
 
 **Note:** This is video-only. The D200 has no speaker.

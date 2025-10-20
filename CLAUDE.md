@@ -10,7 +10,7 @@ It's a high-performance framebuffer video player optimized for 1-bit monochrome
 images with compression and 2x upscaling. The Ulanzi D200 is a Chinese Stream
 Deck knockoff featuring 13-14 customizable LCD keys with 196×196 pixel displays.
 The device ships with an open ADB root shell, which Lucas Teske (@racerxdl)
-mentioned on October 10, 2025
+mentioned on October 11, 2025
 (https://x.com/lucasteske/status/1977145424881561907), enabling custom
 applications like this.
 
