@@ -5,20 +5,22 @@ BadUStudio is designed to play the iconic
 [Ulanzi D200 U-Studio](https://www.ulanzi.com/products/stream-controller-d200)
 stream controller.
 
-The D200 is a [Stream Deck](https://www.elgato.com/ww/en/p/stream-deck) knockoff
-featuring 13 customizable LCD keys, plus a stats window for CPU/GPU monitoring.
+- [Watch the demo on YouTube](https://www.youtube.com/watch?v=MpKpUoZUhWA)
+
+**Note:** The player is video-only. The D200 unfortunately has no speaker.
 
 ### The Discovery
 
-D200 units have been shipping with an open ADB root shell and numerous other
-characteristics that make the device extremely tinker-friendly.
+The Ulanzi D200 is a budget stream controller featuring 13 customizable keys,
+plus a stats window that normally serves either as a clock or for CPU/RAM/GPU
+usage monitoring.
 
-[Lucas Teske (@racerxdl)](https://github.com/racerxdl)
+D200 units have (accidentally?) been shipping with an open adb root shell and
+numerous other characteristics that make the device extremely tinker-friendly.
+
+Lucas Teske ([@racerxdl](https://github.com/racerxdl))
 [mentioned this on October 11, 2025](https://x.com/lucasteske/status/1977145424881561907),
-which led to this project, which exploits that access to turn the device into a
-dedicated Bad Apple!! player.
-
-**Note:** This is video-only. The D200 has no speaker.
+which led to this project.
 
 ## Features
 
@@ -27,10 +29,9 @@ dedicated Bad Apple!! player.
 - **2x upscaling** with optimized nearest-neighbor interpolation
 - **Smart compression** with RLE and special handling for solid colors
 - **Optimized framebuffer rendering** using lookup tables
-- **Top-right corner positioning** on framebuffer (because that's where it fits)
 - **Rolling cache** for smooth playback with minimal memory
-- **Direct framebuffer rendering** with no GPU dependencies
-- **No Qt, X11, or graphics library** dependencies
+- **Direct framebuffer rendering** with no Qt, X11, or graphics library
+  dependencies
 
 ## Requirements
 
